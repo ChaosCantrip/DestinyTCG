@@ -1,0 +1,19 @@
+{
+  "name": "@destinytcg/tsconfig-base",
+  "version": "0.0.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChaosCantrip/DestinyTCG.git",
+    "directory": "apps/tsconfig-base"
+  },
+  "author": {
+    "name": "ChaosCantrip",
+    "email": "dev@chaoscantrip.com",
+    "url": "https://chaoscantrip.com"
+  },
+  "bugs": {
+    "url": "https://github.com/ChaosCantrip/DestinyTCG/issues",
+    "email": "dev@chaoscantrip.com"
+  }
+}
