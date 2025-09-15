@@ -1,0 +1,1 @@
+# DestinyTCG TSConfig Base Package
