@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/ChaosCantrip/DestinyTCG/issues",
     "email": "dev@chaoscantrip.com"
+  },
+  "dependencies": {
+    "@destinytcg/eslint-config": "^0.0.0"
   }
 }
